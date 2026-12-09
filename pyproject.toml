@@ -1,0 +1,22 @@
+[project]
+name = "comfyui-rggb-dng"
+version = "1.0.0"
+description = "Merge bracketed exposures into a single-channel Bayer (RGGB) mosaic and save as a true CFA DNG."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "tifffile",
+]
+
+[project.urls]
+Repository = "https://github.com/<user>/comfyui-rggb-dng"
+Documentation = "https://github.com/<user>/comfyui-rggb-dng#readme"
+"Bug Tracker" = "https://github.com/<user>/comfyui-rggb-dng/issues"
+
+[tool.comfy]
+PublisherId = "<user>"
+DisplayName = "comfyui-rggb-dng"
+Icon = ""
+requires-comfyui = ">=1.0.0"
